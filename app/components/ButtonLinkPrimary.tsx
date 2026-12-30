@@ -9,7 +9,7 @@ function ButtonLinkPrimary({ href, children }: ButtonLinkPrimaryVar) {
   return (
     <Link
       href={href}
-      className="relative rounded-full overflow-hidden border px-3 py-2 text-sm font-medium bg-primary shadow-[inset_0_0_5px_rgba(0,0,0,0.5)]"
+      className="relative rounded-full overflow-hidden border px-3 py-2 text-sm md:text-xl -medium bg-primary shadow-[inset_0_0_5px_rgba(0,0,0,0.5)]"
     >
       <svg
         aria-hidden

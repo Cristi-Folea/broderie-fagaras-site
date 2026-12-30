@@ -4,9 +4,9 @@ import ButtonLinkPrimary from "./ButtonLinkPrimary";
 
 function HeroSection() {
   return (
-    <section className="flex md:flex-row gap-10 px-6 items-center justify-around min-h-screen bg-blue-500 ">
-      <div className="flex-1 bg-yellow-500 ">
-        <h1 className="font-bold min-h-full text-3xl md:text-5xl bg-red-500">
+    <section className="flex md:flex-row gap-10 px-6 items-center justify-around min-h-screen">
+      <div className="flex-1">
+        <h1 className="font-bold min-h-full text-3xl md:text-5xl">
           Atelier de broderie și personalizări textile.
         </h1>
         <p className="text-l py-5 md:text-xl">

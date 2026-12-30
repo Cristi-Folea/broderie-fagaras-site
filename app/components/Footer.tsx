@@ -4,7 +4,7 @@ import Image from "next/image";
 function Footer() {
   return (
     <footer>
-      <div className="flex w-full flex-col items-start justify-around p-10 md:flex-row border-b border-border">
+      <div className="flex w-full flex-col items-start justify-around p-10 md:flex-row border-b border-border ">
         <div className="p-5 md:border-r md:border-border md:pr-10">
           <div className="flex items-center gap-3">
             <h2 className="pb-6 text-2xl font-bold text-primary">
