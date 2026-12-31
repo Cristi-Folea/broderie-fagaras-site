@@ -13,7 +13,7 @@ function CarouselBarItem({ company }: CarouselItemProps) {
         alt={company.alt}
         width={120}
         height={60}
-        className="h-auto grayscale w-16 md:w-20 "
+        className="h-auto grayscale w-16 md:w-20 lg:w-25"
       />
       {/* <span>{company.name}</span> */}
     </div>
