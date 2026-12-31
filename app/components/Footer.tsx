@@ -1,5 +1,6 @@
 import { FaFacebook, FaInstagram } from "react-icons/fa";
 import Image from "next/image";
+import FooterLink from "./FooterLink";
 
 function Footer() {
   return (
@@ -18,7 +19,7 @@ function Footer() {
               rel="noreferrer"
               aria-label="Instagram"
             >
-              <FaInstagram className="cursor-pointer text-2xl hover:text-accent" />
+              <FaInstagram className="cursor-pointer text-2xl hover:scale-110 transition-all duration-100" />
             </a>
 
             <a
@@ -27,7 +28,7 @@ function Footer() {
               rel="noreferrer"
               aria-label="Facebook"
             >
-              <FaFacebook className="cursor-pointer text-2xl hover:text-accent" />
+              <FaFacebook className="cursor-pointer text-2xl hover:scale-110 transition-all duration-100" />
             </a>
           </div>
           <h2 className="text-sm font-semibold pb-2">PROGRAM</h2>
@@ -37,38 +38,24 @@ function Footer() {
         <div className="p-5">
           <h3 className="pb-4 text-xl font-bold text-primary">Companie</h3>
           <ul className="text-muted">
-            <li className="cursor-pointer pb-2 text-base font-semibold hover:text-accent">
-              Despre noi
-            </li>
-            <li className="cursor-pointer pb-2 text-base font-semibold hover:text-accent">
-              Servicii
-            </li>
-            <li className="cursor-pointer pb-2 text-base font-semibold hover:text-accent">
-              Galerie
-            </li>
-            <li className="cursor-pointer pb-2 text-base font-semibold hover:text-accent">
-              Blog
-            </li>
+            <FooterLink href="/contact">Contact</FooterLink>
+            <FooterLink href="#servicii">Servicii</FooterLink>
+            <FooterLink href="#galerie">Galerie</FooterLink>
+            <FooterLink href="#blog">Blog</FooterLink>
           </ul>
         </div>
 
         <div className="p-5">
           <h3 className="pb-4 text-xl font-bold text-primary">Contact</h3>
           <ul className="text-muted">
-            <li className="cursor-pointer pb-2 text-base font-semibold hover:text-accent">
-              Adresa: Str. Cetatii Nr. 9...
-            </li>
-            <li className="cursor-pointer pb-2 text-base font-semibold hover:text-accent">
-              Telefon: 0762484411
-            </li>
-            <li className="cursor-pointer pb-2 text-base font-semibold hover:text-accent">
-              Email: atelierbroderifagaras@yahoo.com
-            </li>
+            <FooterLink href="">Adresa: Str. Cetatii Nr. 9</FooterLink>
+            <FooterLink href="">Telefon: 0762484411</FooterLink>
+            <FooterLink href="">atelierbroderiefagaras@yahoo.com</FooterLink>
           </ul>
         </div>
       </div>
 
-      <div className="flex-col md:flex justify-around gap-1 p-2 text-center text-sm">
+      <div className="md:flex justify-around gap-1 p-2 text-center text-sm">
         <p>© Copyright 2026 Atelier Broderie Făgăraș.</p>
         <p>Made with 3 by Cristi</p>
       </div>

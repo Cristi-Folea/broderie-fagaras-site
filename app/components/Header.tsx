@@ -15,21 +15,21 @@ const Header = () => {
         <div className="flex h-16 items-center justify-between">
           <Link
             href="/"
-            className="text-lg font-bold tracking-tight"
+            className="text-lg md:text-xl font-bold tracking-tight"
             onClick={closeMenu}
           >
             Atelier Broderie Făgăraș
           </Link>
 
           {/* Meniu desktop */}
-          <div className="hidden items-center gap-8 md:flex">
-            <Link href="#despre" className="text-sm font-medium">
+          <div className="hidden items-center gap-8 md:flex md:text-base">
+            <Link href="#despre" className="font-medium">
               Despre noi
             </Link>
-            <Link href="#servicii" className="text-sm font-medium">
+            <Link href="#servicii" className="font-medium">
               Servicii
             </Link>
-            <Link href="#galerie" className="text-sm font-medium">
+            <Link href="#galerie" className="font-medium">
               Galerie
             </Link>
             <Link
