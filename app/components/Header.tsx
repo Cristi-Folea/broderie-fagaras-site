@@ -33,7 +33,7 @@ const Header = () => {
               Galerie
             </Link>
             <Link
-              href="#contact"
+              href="/contact"
               className="rounded-full border px-4 py-2 text-sm font-medium"
             >
               Contact
@@ -80,7 +80,7 @@ const Header = () => {
               Galerie
             </Link>
             <Link
-              href="#contact"
+              href="/contact"
               className="mt-2 rounded-md border px-3 py-3 text-center font-medium"
               onClick={closeMenu}
             >
